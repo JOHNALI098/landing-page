@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+        background-color: aqua;
+        color:rgb(211, 211, 25);
+        text-align: center;
+    }
+    nav{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: white;
+        padding: 20px 50px;
+    }
+    nav .logo{
+        font-weight: bold;
+        font-size: 18px;
+        color: black;
+    }
+    nav ul{
+        display: flex;
+        list-style: none;
+    }
+    nav ul li {
+        margin-left: 20px;
+        text-transform: uppercase;
+    }
+    nav ul li a{
+        text-decoration: none;
+        color: black ;
+        font-weight: 500;
+    }
+    nav ul li a:hover{
+        color: red;
+    }
+    .hero{
+        padding: 100px 20px;
+    }
+    .hero h1{
+        font-size: 40px;
+        margin-bottom: 10px;
+    }
+    .hero h1 span{
+        color: black;
+    }
+    .hero h3{
+        color: gray;
+        font-weight: 100;
+        margin-bottom: 20px;
+    }
+    .hero p{
+max-width: 600px;
+margin-bottom: 20px;
+margin: auto;
+color: blueviolet;
+    }
+    .button{
+margin-bottom: 30px;
+    }
+    .btn{
+        padding: 10px 20px;
+        border: none;
+        margin: 5px;
+        cursor: pointer;
+        border-radius: 5px;
+        font-size: 15px;
+    }
+    .btn-primary{
+        background-color: black;
+        color: white;
+    }
+    .btn-outline{
+        border: 1px solid black;
+        background-color: white;
+        color: blueviolet;
+    }
+    .btn-outline:hover{
+        background: white;
+        color: blueviolet;
+    }
+    .socials-icons{
+        margin-top: 20px;
+    }
+    .socials-icons i{
+        margin: 0 10px;
+        font-size: 30px;
+        color: purple;
+        text-decoration: none;
+    }
+    .socials-icons i:hover{
+        color: red;
+    }
+</style>
+<body>
+    <nav>
+        <div class="logo">Saliha Waheed</div>
+        <ul>
+            <li><a href="#">home</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Skills</a></li>
+            <li><a href="#">project</a></li>
+           
+        </ul>
+    </nav>
+    <section class="hero">
+        <h1>Hi, I am <span>Saliha Waheed</span></h1>
+        <h3>Front End Developer & UI Designer</h3>
+        <p>Saya menciptakan pengalamn digital yang menarik dan fungsional dengan teknologi modern</p><br>
+
+    
+    <div class="button">
+        <button class="btn btn-primary">Lihat Proyek</button>
+        <button class="btn btn-outline">Undhu CV</button>
+    </div>
+    <div class="socials-icons">
+        <i class="fa-brands fa-facebook"></i>
+    <i class="fa-brands fa-twitter"></i>
+    <i class="fa-brands fa-instagram"></i>
+    <i class="fa-brands fa-linkedin"></i>
+    </div>
+    </section>
+</body>
+</html>
